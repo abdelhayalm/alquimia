@@ -1,0 +1,131 @@
+/* Álquimia 5.0 — brand kit layer.
+   Solar Gold #E0A928 · Lapis #28558A · Midnight #111827 · Papyrus #F2EAD6
+   Loaded last; earlier sheets were re-toned to the same palette. */
+:root {
+  --solar: #e0a928;
+  --solar-soft: #eebd4a;
+  --lapis: #28558a;
+  --lapis-soft: #6f97c6;
+  --midnight: #111827;
+  --midnight-deep: #0b1120;
+  --papyrus: #f2ead6;
+  --ivory: #faf6ec;
+  --cream: #f2ead6;
+  --gold: var(--solar);
+  --gold-ink: var(--lapis);
+  --ink: var(--midnight);
+  --line: #e2d6bb;
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+}
+
+body { background: var(--ivory); color: var(--ink); }
+::selection { background: #e0a92855; color: var(--midnight); }
+
+/* Logo: vector lockup, no cropping tricks */
+.brand-logo,
+.checkout-brand {
+  width: auto;
+  height: auto;
+  overflow: visible;
+}
+.brand-logo img,
+.checkout-brand img {
+  position: static;
+  display: block;
+  width: 176px;
+  height: auto;
+  max-width: none;
+}
+.checkout-brand { margin-bottom: 28px; }
+.checkout-brand img { width: 168px; }
+@media (max-width: 1100px) {
+  .brand-logo img { width: 150px; }
+}
+
+/* Chrome */
+.site-header {
+  background: var(--midnight);
+  border-bottom-color: #1f2a3d;
+}
+.site-footer { background: var(--midnight-deep); }
+
+/* Hero: midnight with a quiet lapis horizon behind the emblem */
+.hero {
+  background:
+    radial-gradient(60% 70% at 78% 45%, #28558a33 0%, #28558a14 45%, transparent 75%),
+    var(--midnight);
+}
+.hero h1 em,
+.hero .eyebrow { color: var(--solar); }
+
+
+/* Actions */
+.button { border-radius: 12px; }
+.button-gold {
+  background: var(--solar);
+  border-color: var(--solar);
+  color: var(--midnight);
+}
+.button-dark { background: var(--midnight); color: var(--papyrus); }
+.button-outline { border-color: #9aa6ba; }
+@media (hover: hover) and (pointer: fine) {
+  .button-gold:hover { background: var(--solar-soft); border-color: var(--solar-soft); }
+  .button-dark:hover { background: #1d2a44; }
+  .button-outline:hover { background: #28558a0f; border-color: var(--lapis); }
+}
+:focus-visible { outline: 2px solid var(--lapis); outline-offset: 3px; }
+.hero :focus-visible,
+.site-header :focus-visible,
+.site-footer :focus-visible,
+.closing-cta :focus-visible { outline-color: var(--solar); }
+
+/* Accents on papyrus read in lapis; italic heading lines keep the lapis voice */
+h2 em { color: var(--lapis); }
+.founder h2 em,
+.closing h2 em, .final-cta h2 em { color: var(--solar); }
+
+/* Annual plan: papyrus card framed in solar gold */
+.annual-card { border-color: #e0a92899; }
+.saving-label { background: var(--solar); color: var(--midnight); }
+
+/* Once-only entrances (opacity + small rise), never hiding content without JS */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy > *,
+  .hero-visual { animation: alq-rise 300ms var(--ease-out) both; }
+  .hero-copy > :nth-child(2) { animation-delay: 60ms; }
+  .hero-copy > :nth-child(3) { animation-delay: 120ms; }
+  .hero-copy > :nth-child(n+4) { animation-delay: 180ms; }
+  .hero-visual { animation-delay: 120ms; }
+
+  .js-reveal [data-reveal]:not(.is-in) { opacity: 0; transform: translateY(10px); }
+  .js-reveal [data-reveal] {
+    transition: opacity 300ms var(--ease-out), transform 300ms var(--ease-out);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+
+  /* The learning map grows from the centre outwards */
+  .js-reveal .learning-orbit:not(.is-in) .orbit-core,
+  .js-reveal .learning-orbit:not(.is-in) .orbit-node { opacity: 0; transform: scale(.94); }
+  .js-reveal .learning-orbit:not(.is-in) .orbit-connections path { stroke-dashoffset: 1; }
+  .js-reveal .learning-orbit .orbit-core,
+  .js-reveal .learning-orbit .orbit-node { transition: opacity 300ms var(--ease-out), transform 300ms var(--ease-out); }
+  .js-reveal .learning-orbit .orbit-node { transition-delay: 160ms; }
+  .js-reveal .learning-orbit .orbit-node:nth-child(2) { transition-delay: 220ms; }
+  .js-reveal .learning-orbit .orbit-node:nth-child(3) { transition-delay: 280ms; }
+  .js-reveal .learning-orbit .orbit-node:nth-child(4) { transition-delay: 340ms; }
+  .js-reveal .learning-orbit .orbit-connections path {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+    transition: stroke-dashoffset 600ms var(--ease-out) 100ms;
+  }
+}
+
+@keyframes alq-rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Desktop hero copy is left-aligned, so its actions start on the same edge */
+@media (min-width: 1101px) {
+  body .hero .hero-actions { justify-content: flex-start; }
+}
