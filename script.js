@@ -71,7 +71,7 @@ const mobileQuery = window.matchMedia('(max-width: 640px)');
 const visibleSections = new Set(['home']);
 function refreshMobileJoin() {
   if (!mobileJoin) return;
-  mobileJoin.hidden = !mobileQuery.matches || dialog.open || visibleSections.size > 0;
+  mobileJoin.hidden = !mobileQuery.matches || Boolean(dialog && dialog.open) || visibleSections.size > 0;
   document.body.classList.toggle('has-mobile-join', !mobileJoin.hidden);
 }
 if ('IntersectionObserver' in window) {

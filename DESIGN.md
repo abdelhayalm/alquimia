@@ -22,8 +22,8 @@ Short once-only entrances (`brand.js`) use opacity and transform, last 300ms; th
 ## Mobile
 Center hero and section headings; keep extended prose and form labels aligned for reading. Keep the learning map as a center circle followed by four circles in two columns. Use a compact menu panel, readable type and comfortable form controls. Check 320, 390, 768 and desktop widths whenever browser tooling permits.
 
-## Integration boundaries
-Preserve all four payment routes, prices, signup fields, signed Google receiver, and manual payment confirmation/community invitation. No payment or personal signup is required for a design verification.
+## Integration boundaries (no payment edition)
+This edition has no payment routes, signup form or server. Join actions open WhatsApp with a prefilled message.
 
 ## References applied
 Hapi Website Design and Development Toolkit v1.1: START-HERE and WORKFLOW, Frontend Design, Review Animations, Web Quality Accessibility, and Webapp Testing. Their guidance is adapted to this existing HTML/CSS/JavaScript project.

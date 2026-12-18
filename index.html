@@ -18,9 +18,8 @@
   <link rel="stylesheet" href="style.css?v=4.5">
   <link rel="stylesheet" href="version4.css?v=4.5">
   <link rel="stylesheet" href="pages.css?v=4.5">
-  <link rel="stylesheet" href="checkout.css?v=4.5">
+  <link rel="stylesheet" href="membership.css?v=5.0">
   <script src="script.js?v=4.5" defer></script>
-  <script type="module" src="checkout.js?v=4.5"></script>
   <link rel="stylesheet" href="cta.css?v=4.5">
   <link rel="stylesheet" href="brand.css?v=5.0">
   <script src="brand.js?v=5.0" defer></script>
@@ -222,15 +221,12 @@
     <section class="membership section-light" id="membership" aria-labelledby="membership-title">
       <div class="container">
         <div class="center-heading"><p class="eyebrow">YOUR PLACE IN THE COMMUNITY</p><h2 id="membership-title">Choose your rhythm.<br><em>Get everything.</em></h2><p>One membership. Two ways to support your learning.</p></div>
-        <div class="membership-payment-bar">
-          <div class="payment-bar-copy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg><span>Your currency. Your rhythm. <strong>The same full access.</strong></span></div>
-          <fieldset class="currency-picker" data-currency-picker hidden><legend>Choose your payment currency</legend><label><input type="radio" name="page-currency" value="USD" data-currency-choice checked><span>USD <small>US dollar</small></span></label><label><input type="radio" name="page-currency" value="BRL" data-currency-choice><span>BRL <small>Real brasileiro</small></span></label></fieldset>
-        </div>
+        <div class="membership-payment-bar"><div class="payment-bar-copy"><span>Monthly or annual. <strong>The same full access.</strong></span></div></div>
         <div class="pricing-grid">
-          <article class="price-card"><div class="plan-heading"><svg class="brand-icon " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#icon-calendar"/></svg><p class="plan-label">THE MONTHLY JOURNEY</p></div><h3>Make room for curiosity.</h3><p class="plan-price"><span class="currency" data-currency-symbol>US$</span><span data-card-amount="monthly">25</span><span class="period">/ month</span></p><p class="plan-description">Full access to the community, lessons, live sessions, recordings, and challenges.</p><ul class="plan-list"><li>One month of full membership</li><li>English & Portuguese weekly sessions</li><li>Secure online payment with <span data-provider>Stripe</span></li><li>Your private NAS.com invitation after payment confirmation</li></ul><a class="button button-outline" data-membership="monthly" href="https://wa.me/5561999598410?text=Hello%2C%20%C3%81lquimia%20team%21%20I%27d%20like%20to%20join%20monthly%20for%20US%2425.%20Please%20help%20me%20arrange%20payment%20directly%20with%20%C3%81lquimia%20and%20receive%20my%20NAS.com%20invitation.">Join monthly</a></article>
-          <article class="price-card annual-card"><span class="saving-label" data-annual-badge>12 MONTHS FOR THE PRICE OF 10</span><div class="plan-heading"><svg class="brand-icon " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#icon-calendar"/></svg><p class="plan-label">THE YEAR-LONG JOURNEY</p></div><h3>A year for you.<br>A future for Álquimia.</h3><p class="plan-price"><span class="currency" data-currency-symbol>US$</span><span data-card-amount="annual">250</span><span class="period">/ 12 months</span></p><p class="plan-description">One payment for twelve months of full access. Invest in your learning and help the school and community grow with a year ahead to plan.</p><ul class="plan-list"><li>Twelve months of full membership</li><li data-annual-saving>Save US$50 versus 12 monthly payments</li><li>Secure online payment with <span data-provider>Stripe</span></li><li>Your private NAS.com invitation after payment confirmation</li></ul><a class="button button-dark" data-membership="annual" href="https://wa.me/5561999598410?text=Hello%2C%20%C3%81lquimia%20team%21%20I%27d%20like%20to%20join%20for%20twelve%20months%20for%20US%24250.%20Please%20help%20me%20arrange%20payment%20directly%20with%20%C3%81lquimia%20and%20receive%20my%20NAS.com%20invitation.">Invest in a year</a></article>
+          <article class="price-card"><div class="plan-heading"><svg class="brand-icon " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#icon-calendar"/></svg><p class="plan-label">THE MONTHLY JOURNEY</p></div><h3>Make room for curiosity.</h3><p class="plan-price"><span class="currency">US$</span><span data-card-amount="monthly">25</span><span class="period">/ month</span></p><p class="plan-description">Full access to the community, lessons, live sessions, recordings, and challenges.</p><ul class="plan-list"><li>One month of full membership</li><li>English & Portuguese weekly sessions</li><li>Join directly with the Álquimia team on WhatsApp</li><li>Your private NAS.com invitation from the team</li></ul><a class="button button-outline" target="_blank" rel="noopener noreferrer" href="https://wa.me/5561999598410?text=Hello%2C%20%C3%81lquimia%20team%21%20I%27d%20like%20to%20join%20monthly%20for%20US%2425.%20Could%20you%20tell%20me%20the%20next%20steps%3F">Join monthly</a></article>
+          <article class="price-card annual-card"><span class="saving-label">12 MONTHS FOR THE PRICE OF 10</span><div class="plan-heading"><svg class="brand-icon " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#icon-calendar"/></svg><p class="plan-label">THE YEAR-LONG JOURNEY</p></div><h3>A year for you.<br>A future for Álquimia.</h3><p class="plan-price"><span class="currency">US$</span><span data-card-amount="annual">250</span><span class="period">/ 12 months</span></p><p class="plan-description">One payment for twelve months of full access. Invest in your learning and help the school and community grow with a year ahead to plan.</p><ul class="plan-list"><li>Twelve months of full membership</li><li >Save US$50 versus 12 monthly payments</li><li>Join directly with the Álquimia team on WhatsApp</li><li>Your private NAS.com invitation from the team</li></ul><a class="button button-dark" target="_blank" rel="noopener noreferrer" href="https://wa.me/5561999598410?text=Hello%2C%20%C3%81lquimia%20team%21%20I%27d%20like%20to%20join%20for%20twelve%20months%20for%20US%24250.%20Could%20you%20tell%20me%20the%20next%20steps%3F">Invest in a year</a></article>
         </div>
-        <p class="checkout-reassurance"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg> Secure hosted checkout <span>·</span> Same full access in either currency <span>·</span> Personal welcome from Álquimia</p>
+        <p class="checkout-reassurance">Same full access on both plans <span>·</span> Personal welcome from Álquimia</p>
       </div>
     </section>
 
@@ -240,8 +236,8 @@
           <details><summary>Can I join as a beginner?</summary><p>Yes. The membership includes foundational lessons, quizzes, and exercises. You can begin with the foundations or use the community activities to practice what you already know.</p></details>
           <details><summary>Are English and Portuguese sessions separate?</summary><p>Yes. There are separate English and Portuguese live sessions each week, with captions and recordings. Choose your preferred session language when you join.</p></details>
           <details><summary>What if I can’t attend live?</summary><p>Weekly sessions are recorded, so you can revisit the material during your membership.</p></details>
-          <details><summary>Do monthly and annual members get the same access?</summary><p>Yes. Monthly and annual members receive the same full access. Select USD or BRL above to see the price and annual savings in your preferred payment currency.</p></details>
-          <details><summary>How do payment and community access work?</summary><p>Choose your plan and payment currency, then enter your name, email, country, and preferred session language. We save your signup details privately before opening secure checkout: Stripe for US dollars or InfinitePay for Brazilian reais. Use the same email at checkout so we can match your payment. After payment is confirmed, the Álquimia team manually invites you to NAS.com and shares the private WhatsApp group and weekly meeting details.</p></details>
+          <details><summary>Do monthly and annual members get the same access?</summary><p>Yes. Monthly and annual members receive the same full access. The annual plan simply costs less than twelve monthly payments.</p></details>
+          <details><summary>How do I join?</summary><p>Choose monthly or annual and message the Álquimia team on WhatsApp. We arrange everything with you personally, then invite you to NAS.com and share the private WhatsApp group and weekly meeting details.</p></details>
           <details><summary>Can I arrange private classes?</summary><p>Private classes are organized separately, directly with Álquimia. Contact the team on WhatsApp to discuss your needs.</p></details>
         </div></div>
     </section>
@@ -256,44 +252,6 @@
 
   <footer class="site-footer"><div class="container"><div class="footer-top"><div><a class="brand" href="index.html" aria-label="Álquimia home"><span class="brand-logo"><img src="assets/alquimia-horizontal.svg" alt="" width="820" height="150" loading="lazy"></span></a><p>The Alchemy of Arabic.<br>Rooted in Egypt. Open to the world.</p></div><nav aria-label="Footer navigation"><a href="#experience">The experience</a><a href="method.html">Our method</a><a href="about.html">About Álquimia</a><a href="#membership">Membership</a><a href="#faq">Questions</a><a href="https://wa.me/5561999598410" target="_blank" rel="noopener noreferrer" aria-label="Contact the Álquimia team on WhatsApp">Álquimia team</a></nav></div><div class="footer-bottom"><span>© <span id="copyright-year">2026</span> Álquimia.</span><span>Language. Culture. Community.</span></div></div></footer>
 
-  <aside class="mobile-join" aria-label="Membership shortcut" hidden><div><strong>One membership. Everything.</strong><span data-mobile-price>US$25/month · US$250/year</span></div><a class="button button-gold" href="#membership">Join</a></aside>
-
-  <dialog class="join-dialog checkout-dialog" id="join-dialog" aria-labelledby="join-title" aria-describedby="join-description">
-    <button class="dialog-close" type="button" aria-label="Close membership form">×</button>
-    <div class="checkout-layout">
-      <aside class="checkout-story" aria-label="Membership summary">
-        <span class="brand-logo checkout-brand"><img src="assets/alquimia-horizontal.svg" alt="Álquimia" width="820" height="150"></span>
-        <p class="eyebrow" data-copy="eyebrow">YOUR NEXT CHAPTER</p>
-        <h2 id="join-title" data-copy="title">Make it yours.</h2>
-        <p id="join-description" data-copy="intro">A few details, then secure payment. Your place in the community starts here.</p>
-        <div class="checkout-inclusions"><p data-copy="included">Everything included</p><ul><li data-copy="benefit1">Weekly live sessions &amp; recordings</li><li data-copy="benefit2">Lessons, creative missions &amp; challenges</li><li data-copy="benefit3">Private NAS.com &amp; WhatsApp community</li></ul></div>
-        <div class="checkout-order" aria-live="polite" aria-atomic="true"><span id="checkout-plan-name">Monthly</span><div><strong id="checkout-total">US$25</strong><span id="checkout-period">/ month</span></div><p id="checkout-saving"></p></div>
-        <p class="checkout-support" id="checkout-support">Make room for curiosity, conversation, and a community to grow with.</p>
-      </aside>
-      <div class="checkout-form-panel">
-        <ol class="checkout-steps" aria-label="Joining journey"><li class="current"><span>01</span> <b data-copy="details">Your details</b></li><li><span>02</span> <b data-copy="payment">Due at checkout</b></li></ol>
-        <form id="join-form" action="/api/signup" method="post">
-          <fieldset class="plan-picker"><legend data-copy="plan">Your membership</legend><div class="plan-options">
-            <label class="plan-option"><input type="radio" name="membership" value="monthly" checked required><span><strong data-copy="monthly">Monthly</strong><span data-choice-price>US$25 / month</span></span></label>
-            <label class="plan-option"><input type="radio" name="membership" value="annual" required><span><strong data-copy="annual">Annual</strong><span data-choice-price>US$250 / 12 months</span><small id="checkout-choice-saving">Save US$50</small></span></label>
-          </div></fieldset>
-          <fieldset class="currency-picker checkout-currency" data-currency-picker hidden><legend data-copy="currency">Pay in</legend><label><input type="radio" name="currency" value="USD" data-currency-choice checked required><span>USD <small>US dollar</small></span></label><label><input type="radio" name="currency" value="BRL" data-currency-choice required><span>BRL <small>Real brasileiro</small></span></label></fieldset>
-          <div class="field"><label for="member-name" data-copy="name">Full name</label><input id="member-name" name="name" type="text" autocomplete="name" required maxlength="100"></div>
-          <div class="field"><label for="member-email" data-copy="email">Email address</label><input id="member-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254" aria-describedby="invitation-email-note"></div>
-          <p class="field-note" id="invitation-email-note" data-copy="detailsNote">Use the email where you’d like to receive your community invitation.</p>
-          <div class="checkout-field-row"><div class="field"><label for="member-country" data-copy="country">Country</label><select id="member-country" name="country" autocomplete="country" required><option value="">Select your country</option></select></div><div class="field"><label for="session-language" data-copy="language">Weekly session language</label><select id="session-language" name="language"><option value="English">English</option><option value="Português">Português</option></select></div></div>
-          <p class="session-note" data-copy="session">Separate English and Portuguese sessions. Both are included.</p>
-          <div class="checkout-honey" aria-hidden="true"><label for="member-website">Leave this field empty</label><input id="member-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
-          <p class="form-privacy" data-copy="privacy">We save your details privately to prepare your community access. Your payment details are handled by the payment provider.</p>
-          <button class="button button-dark checkout-submit" id="checkout-submit" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg><span data-copy="cta">Continue to secure payment</span></button>
-          <p class="checkout-provider-note"><span data-copy="secure">Secure payment with</span> <strong data-provider>Stripe</strong></p>
-          <p class="form-note" id="checkout-redirect">Next, you’ll open Stripe in this tab to complete payment.</p>
-          <p class="checkout-status" id="checkout-status" role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></p>
-        </form>
-        <details class="checkout-after"><summary data-copy="afterTitle">NAS.com &amp; community access</summary><p data-copy="access">After payment is confirmed, the Álquimia team emails your NAS.com invitation and shares the WhatsApp group and weekly meeting details.</p></details>
-        <a class="checkout-help" href="https://wa.me/5561999598410" target="_blank" rel="noopener noreferrer"><span data-copy="help">Need a hand? Talk with Álquimia</span></a>
-      </div>
-    </div>
-  </dialog>
+  <aside class="mobile-join" aria-label="Membership shortcut" hidden><div><strong>One membership. Everything.</strong><span>US$25/month · US$250/year</span></div><a class="button button-gold" href="#membership">Join</a></aside>
 </body>
 </html>
