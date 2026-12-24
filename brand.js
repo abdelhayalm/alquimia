@@ -9,7 +9,7 @@
   sections.forEach(section => {
     const head = section.querySelector('.section-heading, .section-intro, h2');
     if (head && !head.closest('.hero') && !head.hasAttribute('data-reveal')) head.setAttribute('data-reveal', '');
-    section.querySelectorAll('.experience-card, .benefits-grid > article, .price-card, .faq-list details')
+    section.querySelectorAll('.egypt-copy, .experience-card, .benefits-grid > article, .price-card, .faq-list details')
       .forEach((el, i) => { el.setAttribute('data-reveal', ''); el.style.setProperty('--reveal-delay', (i % 3) * 60 + 'ms'); });
   });
   document.querySelectorAll('.orbit-connections path').forEach(p => p.setAttribute('pathLength', '1'));

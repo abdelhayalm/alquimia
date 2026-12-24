@@ -65,25 +65,3 @@ if (sampleTabs.length) {
 
 const yearLabel = document.getElementById('copyright-year');
 if (yearLabel) yearLabel.textContent = new Date().getFullYear();
-
-const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-const chapterAnimations = new Set();
-if ('IntersectionObserver' in window) {
-  const reveal = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      reveal.unobserve(entry.target);
-      if (reducedMotion.matches || !entry.target.animate) return;
-      const animation = entry.target.animate(
-        [{ opacity: .72, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }],
-        { duration: 260, easing: 'cubic-bezier(.22, 1, .36, 1)' }
-      );
-      chapterAnimations.add(animation);
-      animation.finished.then(() => chapterAnimations.delete(animation)).catch(() => {});
-    });
-  }, { threshold: .1 });
-  document.querySelectorAll('[data-reveal]').forEach(element => reveal.observe(element));
-}
-reducedMotion.addEventListener('change', () => {
-  if (reducedMotion.matches) chapterAnimations.forEach(animation => animation.cancel());
-});

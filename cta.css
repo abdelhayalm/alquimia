@@ -2,8 +2,8 @@
 :root {
   --action-radius: 12px;
   --control-radius: 10px;
-  --action-gold: #e0a928;
-  --action-ink: #111827;
+  --action-gold: #ebb02a;
+  --action-ink: #1a1a1a;
   --action-duration: 180ms;
 }
 body :is(main, .mobile-join, .checkout-dialog) :is(.button, .text-link),
@@ -18,7 +18,7 @@ body .header-inner .nav-join {
   gap: 10px;
   margin-inline: auto;
   padding: 12px 24px;
-  border: 1px solid #c4b18a;
+  border: 1px solid #ebb02a;
   border-radius: var(--action-radius);
   background: transparent;
   color: var(--action-ink);
@@ -32,16 +32,16 @@ body .header-inner .nav-join {
 }
 body :is(main, .mobile-join, .checkout-dialog) .button-gold,
 body .header-inner .nav-join {
-  background: var(--action-gold); color: #141925; border-color: var(--action-gold);
+  background: var(--action-gold); color: #1a1a1a; border-color: var(--action-gold);
 }
 body main .button.button-dark,
 body .checkout-dialog form .checkout-submit {
-  background: var(--action-ink); color: #fbf2de; border-color: var(--action-ink);
+  background: var(--action-ink); color: #f2ead6; border-color: var(--action-ink);
 }
 body :is(.hero, .founder-copy, .chapter-hero, .editorial-closing, .closing) .text-link {
-  color: #efdfbb; border-color: #727c91; background: transparent;
+  color: #f2ead6; border-color: #1a1a1a80; background: transparent;
 }
-body .about-hero .text-link { color: var(--action-ink); border-color: #768093; }
+body .about-hero .text-link { color: var(--action-ink); border-color: #1a1a1a80; }
 body :is(.hero-actions, .chapter-actions) > :is(.button, .text-link) { margin-inline: 0; }
 body :is(.hero-actions, .chapter-actions) { justify-content: center; align-items: center; gap: 12px; }
 body .experience-bottom, body .annual-support, body .membership-payment-bar {
@@ -56,27 +56,27 @@ body .currency-switch, body .currency-picker { margin-inline: auto; justify-cont
 body .currency-picker label { border-radius: var(--control-radius); justify-content: center; box-shadow: none; }
 body .currency-picker label:has(input:checked) { border-color: var(--action-ink); box-shadow: none; }
 body .currency-picker label:focus-within { outline: none; }
-body .currency-picker label:has(input:focus-visible) { outline: 2px solid #28548a; outline-offset: 0; }
+body .currency-picker label:has(input:focus-visible) { outline: 2px solid #2e5a8a; outline-offset: 0; }
 body .payment-bar-copy { justify-content: center; }
 body main [id] { scroll-margin-top: calc(var(--header-height, 85px) + 24px); }
 body :is(.button, .text-link, .nav-join):focus-visible,
 body :is(.mission-tabs, .chapter-tabs) button:focus-visible {
-  outline: 3px solid #28548a; outline-offset: 3px;
+  outline: 3px solid #2e5a8a; outline-offset: 3px;
 }
-body :is(.hero, .chapter-hero, .founder-copy, .closing, .editorial-closing) :is(.button, .text-link):focus-visible { outline-color: #f3d38f; }
-body .about-hero .text-link:focus-visible { outline-color: #28548a; }
+body :is(.hero, .chapter-hero, .founder-copy, .closing, .editorial-closing) :is(.button, .text-link):focus-visible { outline-color: #ebb02a; }
+body .about-hero .text-link:focus-visible { outline-color: #2e5a8a; }
 body .checkout-dialog .dialog-close { min-width: 44px; min-height: 44px; border-radius: var(--control-radius); }
 body .checkout-help { justify-content: center; text-align: center; min-height: 44px; }
 body .checkout-after summary { min-height: 44px; padding-block: 10px; }
 @media (hover: hover) and (pointer: fine) {
   body :is(main, .mobile-join, .checkout-dialog) :is(.button, .text-link):hover,
   body .header-inner .nav-join:hover {
-    background: #f1e7cf; color: var(--action-ink); border-color: #28548a; transform: translateY(-1px); box-shadow: none;
+    background: #f2ead6; color: var(--action-ink); border-color: #2e5a8a; transform: translateY(-1px); box-shadow: none;
   }
-  body :is(main, .mobile-join) .button-gold:hover, body .header-inner .nav-join:hover { background: #eebd4a; border-color: #eebd4a; }
-  body main .button.button-dark:hover, body .checkout-dialog form .checkout-submit:hover { background: #28324a !important; color: #fbf2de; border-color: #28324a; }
-  body :is(.hero, .founder-copy, .chapter-hero, .editorial-closing, .closing) .text-link:hover { background: #ffffff0d; color: #faeed4; border-color: #e0a928; }
-  body .about-hero .text-link:hover { background: #ecdfc0; color: var(--action-ink); border-color: #28548a; }
+  body :is(main, .mobile-join) .button-gold:hover, body .header-inner .nav-join:hover { background: #ebb02a; border-color: #ebb02a; }
+  body main .button.button-dark:hover, body .checkout-dialog form .checkout-submit:hover { background: #1a1a1a !important; color: #f2ead6; border-color: #f2ead640; }
+  body :is(.hero, .founder-copy, .chapter-hero, .editorial-closing, .closing) .text-link:hover { background: #f2ead60d; color: #f2ead6; border-color: #ebb02a; }
+  body .about-hero .text-link:hover { background: #f2ead6; color: var(--action-ink); border-color: #2e5a8a; }
 }
 body :is(main, .mobile-join, .checkout-dialog) :is(.button, .text-link):active,
 body .header-inner .nav-join:active { transform: none; box-shadow: none; }
@@ -85,10 +85,10 @@ body .orbit-footer { justify-content: center; text-align: center; }
 body .orbit-footer > p { width: 100%; margin-inline: auto; }
 body :is(.orbit-node, .orbit-core) { transition: translate .2s ease, border-color .2s ease; }
 @media (hover: hover) and (pointer: fine) {
-  body :is(.orbit-node, .orbit-core):hover { translate: 0 -2px; border-color: #2e609e; }
+  body :is(.orbit-node, .orbit-core):hover { translate: 0 -2px; border-color: #2e5a8a; }
 }
 @media (max-width: 600px) {
-  body .about-hero .text-link { color: var(--action-ink); border-color: #768093; }
+  body .about-hero .text-link { color: var(--action-ink); border-color: #1a1a1a80; }
 body :is(.hero-actions, .chapter-actions) { flex-direction: column; }
   body :is(.hero-actions, .chapter-actions) > :is(.button, .text-link) { width: 100%; max-width: 360px; align-self: center; }
   body :is(main, .checkout-dialog) :is(.button, .text-link) { font-size: 14px; padding: 12px 18px; }
@@ -102,7 +102,7 @@ body :is(.hero-actions, .chapter-actions) { flex-direction: column; }
 }
 
 /* Real cultural imagery for the three learning missions. */
-body .mission-photo { height: auto; width: 100%; aspect-ratio: 3 / 2; margin: 0 0 24px; border-radius: 12px; background: #181e2c; }
+body .mission-photo { height: auto; width: 100%; aspect-ratio: 3 / 2; margin: 0 0 24px; border-radius: 12px; background: #1a1a1a; }
 body .mission-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 body #mission-sound .mission-photo img { object-position: 50% 20%; }
 body #mission-art .mission-photo img { object-position: 50% 55%; }

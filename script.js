@@ -89,27 +89,3 @@ if ('IntersectionObserver' in window) {
 }
 document.addEventListener('membership-dialog-change', refreshMobileJoin);
 document.getElementById('copyright-year').textContent = new Date().getFullYear();
-
-// Short, once-only entrances. Content never depends on a CSS hidden state.
-const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-const revealAnimations = new Set();
-if ('IntersectionObserver' in window) {
-  const revealObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      revealObserver.unobserve(entry.target);
-      if (reducedMotion.matches || !entry.target.animate) return;
-      const animation = entry.target.animate(
-        [{ opacity: .72, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }],
-        { duration: 260, easing: 'cubic-bezier(.22, 1, .36, 1)' }
-      );
-      revealAnimations.add(animation);
-      animation.finished.then(() => revealAnimations.delete(animation)).catch(() => {});
-    });
-  }, { threshold: .1 });
-  document.querySelectorAll('.why-heading, .experience-cards, .egypt-copy, .founder-introduction, .center-heading')
-    .forEach(element => revealObserver.observe(element));
-}
-reducedMotion.addEventListener('change', () => {
-  if (reducedMotion.matches) revealAnimations.forEach(animation => animation.cancel());
-});

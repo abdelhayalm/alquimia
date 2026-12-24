@@ -1,131 +1,162 @@
-/* Álquimia 5.0 — brand kit layer.
-   Solar Gold #E0A928 · Lapis #28558A · Midnight #111827 · Papyrus #F2EAD6
-   Loaded last; earlier sheets were re-toned to the same palette. */
+/* Álquimia 5.1 — brand kit layer (kit of 3 December 2026). Loaded last.
+   Sun gold #EBB02A · Red ochre #B8362C · Egyptian blue #2E5A8A
+   Carbon black #1A1A1A · Gypsum white #F2EAD6
+   Cinzel (headlines) · Marcellus (subtitles) · Inter (body) · Scheherazade New (Arabic) */
+@font-face { font-family: "Cinzel"; src: url("assets/fonts/cinzel-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Marcellus"; src: url("assets/fonts/marcellus-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("assets/fonts/inter-var.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "Scheherazade New"; src: url("assets/fonts/scheherazade-new-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+
 :root {
-  --solar: #e0a928;
-  --solar-soft: #eebd4a;
-  --lapis: #28558a;
-  --lapis-soft: #6f97c6;
-  --midnight: #111827;
-  --midnight-deep: #0b1120;
-  --papyrus: #f2ead6;
-  --ivory: #faf6ec;
-  --cream: #f2ead6;
-  --gold: var(--solar);
-  --gold-ink: var(--lapis);
-  --ink: var(--midnight);
-  --line: #e2d6bb;
+  --sun-gold: #ebb02a;
+  --red-ochre: #b8362c;
+  --egyptian-blue: #2e5a8a;
+  --carbon: #1a1a1a;
+  --gypsum: #f2ead6;
+  /* names used by the earlier sheets */
+  --gold: var(--sun-gold);
+  --gold-ink: var(--egyptian-blue);
+  --ink: var(--carbon);
+  --muted: var(--carbon);
+  --ivory: var(--gypsum);
+  --cream: var(--gypsum);
+  --line: var(--sun-gold);
+  --action-gold: var(--red-ochre);
+  --action-ink: var(--carbon);
+  --display: "Cinzel", Georgia, "Times New Roman", serif;
+  --serif: "Marcellus", Georgia, "Times New Roman", serif;
+  --sans: "Inter", Arial, Helvetica, sans-serif;
+  --arabic: "Scheherazade New", "Geeza Pro", "Times New Roman", serif;
   --ease-out: cubic-bezier(.16, 1, .3, 1);
 }
+body { background: var(--gypsum); color: var(--carbon); }
+::selection { background: var(--sun-gold); color: var(--carbon); }
 
-body { background: var(--ivory); color: var(--ink); }
-::selection { background: #e0a92855; color: var(--midnight); }
+/* Type */
+h1, h2, body .hero h1, body .editorial-page h1 {
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.12;
+}
+h2, body .center-heading h2 { font-size: clamp(28px, 3.5vw, 46px); }
+body .hero h1 { font-size: clamp(34px, 4.4vw, 60px); }
+body .chapter-hero h1, body .about-hero h1 { font-size: clamp(32px, 4.3vw, 58px); }
+h3 { letter-spacing: 0; }
+/* Cinzel and Marcellus have no italics: emphasis is colour */
+body em, body .checkout-support { font-style: normal; }
+h2 em { color: var(--egyptian-blue); }
+.orbit-core > p { letter-spacing: 0; }
+body [lang="ar"] {
+  font-family: var(--arabic) !important; /* one Arabic face everywhere */
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.6;
+}
+body .orbit-core-glyph { font-size: 38px; line-height: 1.4; margin-bottom: 2px; }
 
-/* Logo: vector lockup, no cropping tricks */
-.brand-logo,
-.checkout-brand {
-  width: auto;
-  height: auto;
-  overflow: visible;
-}
-.brand-logo img,
-.checkout-brand img {
-  position: static;
-  display: block;
-  width: 176px;
-  height: auto;
-  max-width: none;
-}
+/* Logo */
+.brand-logo, .checkout-brand { width: auto; height: auto; overflow: visible; }
+.brand-logo img, .checkout-brand img { position: static; display: block; width: 176px; height: auto; max-width: none; }
 .checkout-brand { margin-bottom: 28px; }
 .checkout-brand img { width: 168px; }
-@media (max-width: 1100px) {
-  .brand-logo img { width: 150px; }
-}
+body .hero-mark { width: min(100%, 320px); height: auto; margin: 26px auto; }
+@media (max-width: 1100px) { .brand-logo img { width: 150px; } }
 
-/* Chrome */
-.site-header {
-  background: var(--midnight);
-  border-bottom-color: #1f2a3d;
-}
-.site-footer { background: var(--midnight-deep); }
+/* Grounds: gypsum pages, carbon for the hero and footer, blue for the educator */
+.site-header, .hero, .site-footer { background: var(--carbon); }
+.site-header { border-bottom-color: #f2ead640; }
+.site-footer { border-top: 1px solid #f2ead640; }
+.visual-topline, .footer-bottom { color: var(--gypsum); }
+.hero h1 em, .hero .eyebrow { color: var(--sun-gold); }
+.section-light, .experience-canvas { background: var(--gypsum); }
+.founder { background: var(--egyptian-blue); }
+.founder .eyebrow, .founder-copy, .founder-copy p, .founder-copy strong,
+.founder .brand-icon, .founder-proof > span, .founder-photo figcaption > span { color: var(--gypsum); }
+.founder h2 em, .closing h2 em { color: var(--sun-gold); }
+.experience-card, .experience-art { background: var(--gypsum); }
+.experience-community { background: var(--egyptian-blue); border-color: var(--egyptian-blue); }
+.experience-community :is(h3, p, .pillar-index, .pillar-note) { color: var(--gypsum); }
+.experience-community .brand-icon { color: var(--sun-gold); }
+.closing-shade { background: #1a1a1ab8; }
+body .closing-backdrop img { filter: none; transform: none; }
+.about-hero-photo figcaption { padding: 18px 26px; background: #1a1a1ad9; color: var(--gypsum); }
+.annual-card { background: var(--gypsum); border: 2px solid var(--sun-gold); }
+.saving-label { background: var(--sun-gold); color: var(--carbon); }
 
-/* Hero: midnight with a quiet lapis horizon behind the emblem */
-.hero {
-  background:
-    radial-gradient(60% 70% at 78% 45%, #28558a33 0%, #28558a14 45%, transparent 75%),
-    var(--midnight);
-}
-.hero h1 em,
-.hero .eyebrow { color: var(--solar); }
-
-
-/* Actions */
+/* Actions: red ochre is the one thing to tap */
 .button { border-radius: 12px; }
-.button-gold {
-  background: var(--solar);
-  border-color: var(--solar);
-  color: var(--midnight);
-}
-.button-dark { background: var(--midnight); color: var(--papyrus); }
-.button-outline { border-color: #9aa6ba; }
+body :is(main, .mobile-join) .button-gold,
+body .header-inner .nav-join { background: var(--red-ochre); border-color: var(--red-ochre); color: var(--gypsum); }
 @media (hover: hover) and (pointer: fine) {
-  .button-gold:hover { background: var(--solar-soft); border-color: var(--solar-soft); }
-  .button-dark:hover { background: #1d2a44; }
-  .button-outline:hover { background: #28558a0f; border-color: var(--lapis); }
+  body :is(main, .mobile-join) .button-gold:hover,
+  body .header-inner .nav-join:hover { background: var(--sun-gold); border-color: var(--sun-gold); color: var(--carbon); }
 }
-:focus-visible { outline: 2px solid var(--lapis); outline-offset: 3px; }
-.hero :focus-visible,
-.site-header :focus-visible,
-.site-footer :focus-visible,
-.closing-cta :focus-visible { outline-color: var(--solar); }
+:focus-visible { outline: 2px solid var(--egyptian-blue); outline-offset: 3px; }
+body :is(.hero, .site-header, .site-footer, .closing, .founder) :focus-visible { outline-color: var(--sun-gold); }
 
-/* Accents on papyrus read in lapis; italic heading lines keep the lapis voice */
-h2 em { color: var(--lapis); }
-.founder h2 em,
-.closing h2 em, .final-cta h2 em { color: var(--solar); }
+body .closing .chapter-actions { align-items: center; margin-top: 30px; }
+body .closing .chapter-actions > * { margin-top: 0; }
 
-/* Annual plan: papyrus card framed in solar gold */
-.annual-card { border-color: #e0a92899; }
-.saving-label { background: var(--solar); color: var(--midnight); }
+/* Controls need a visible edge (3:1): blue on gypsum, gypsum on carbon and blue */
+body :is(main, .mobile-join, .checkout-dialog) :is(.button-outline, .text-link) { border-color: var(--egyptian-blue); }
+body :is(.hero, .founder, .chapter-hero:not(.about-hero), .editorial-closing, .closing) .text-link { border-color: var(--gypsum); }
+body .checkout-dialog :is(input:not([type="radio"]), select):not([aria-invalid="true"]),
+body .currency-picker label { border-color: var(--egyptian-blue); }
+body .checkout-dialog :is(input, select):focus { outline: 2px solid var(--egyptian-blue); outline-offset: 2px; box-shadow: none; }
+body .checkout-dialog .plan-option:has(input:checked) { border-color: var(--egyptian-blue); box-shadow: inset 0 0 0 1px var(--egyptian-blue); }
+.plan-price, .checkout-order strong, .founder-proof strong { font-variant-numeric: lining-nums; }
+
+/* Portrait is cropped in the file, not by scaling in the browser */
+body .portrait-frame img { transform: none; object-position: center; }
+
+@media (min-width: 1101px) { body .hero .hero-actions { justify-content: flex-start; } }
+@media (max-width: 1100px) {
+  body .orbit-core { padding: 14px; }
+  body .orbit-core-glyph { font-size: 30px; line-height: 1.25; margin: 0; }
+  body .orbit-core > p { font-size: 21px; }
+  body .orbit-core-note { margin-top: 6px; letter-spacing: .04em; white-space: nowrap; }
+}
+@media (max-width: 760px) {
+  /* Seal labels sit on the ring, clear of the words inside it */
+  body .seal-top { top: 0; }
+  body .seal-left, body .seal-right { bottom: 13%; letter-spacing: .04em; }
+  body .seal-center > span[lang="ar"] { font-size: 46px; line-height: 1.35; }
+  body .seal-transliteration { margin-top: 2px; }
+  body .seal-center p { font-size: 19px; margin-top: 10px; }
+  .benefit-heading { flex-direction: column; justify-content: center; gap: 10px; }
+  .hero-footer > span:last-child { max-width: none; text-align: center; }
+  .site-footer .footer-top { flex-direction: column; align-items: center; text-align: center; }
+  .site-footer .footer-top nav { justify-content: center; }
+  body main h2, body .center-heading h2 { font-size: clamp(27px, 7.2vw, 38px); }
+  .site-footer .footer-bottom { justify-content: center; flex-wrap: wrap; }
+}
 
 /* Once-only entrances (opacity + small rise), never hiding content without JS */
 @media (prefers-reduced-motion: no-preference) {
-  .hero-copy > *,
-  .hero-visual { animation: alq-rise 300ms var(--ease-out) both; }
+  .hero-copy > *, .hero-visual { animation: alq-rise 300ms var(--ease-out) both; }
   .hero-copy > :nth-child(2) { animation-delay: 60ms; }
   .hero-copy > :nth-child(3) { animation-delay: 120ms; }
   .hero-copy > :nth-child(n+4) { animation-delay: 180ms; }
   .hero-visual { animation-delay: 120ms; }
-
   .js-reveal [data-reveal]:not(.is-in) { opacity: 0; transform: translateY(10px); }
   .js-reveal [data-reveal] {
     transition: opacity 300ms var(--ease-out), transform 300ms var(--ease-out);
     transition-delay: var(--reveal-delay, 0ms);
   }
-
-  /* The learning map grows from the centre outwards */
-  .js-reveal .learning-orbit:not(.is-in) .orbit-core,
-  .js-reveal .learning-orbit:not(.is-in) .orbit-node { opacity: 0; transform: scale(.94); }
+  /* `scale`, not `transform`: the circles are positioned with transform */
+  .js-reveal .learning-orbit:not(.is-in) :is(.orbit-core, .orbit-node) { opacity: 0; scale: .94; }
   .js-reveal .learning-orbit:not(.is-in) .orbit-connections path { stroke-dashoffset: 1; }
-  .js-reveal .learning-orbit .orbit-core,
-  .js-reveal .learning-orbit .orbit-node { transition: opacity 300ms var(--ease-out), transform 300ms var(--ease-out); }
-  .js-reveal .learning-orbit .orbit-node { transition-delay: 160ms; }
-  .js-reveal .learning-orbit .orbit-node:nth-child(2) { transition-delay: 220ms; }
-  .js-reveal .learning-orbit .orbit-node:nth-child(3) { transition-delay: 280ms; }
-  .js-reveal .learning-orbit .orbit-node:nth-child(4) { transition-delay: 340ms; }
+  .js-reveal .learning-orbit :is(.orbit-core, .orbit-node) {
+    transition: opacity 300ms var(--ease-out) var(--orbit-delay, 0ms), scale 300ms var(--ease-out) var(--orbit-delay, 0ms), translate 200ms ease, border-color 200ms ease;
+  }
+  .js-reveal .learning-orbit .orbit-node { --orbit-delay: 160ms; }
+  .js-reveal .learning-orbit .orbit-node:nth-child(2) { --orbit-delay: 220ms; }
+  .js-reveal .learning-orbit .orbit-node:nth-child(3) { --orbit-delay: 280ms; }
+  .js-reveal .learning-orbit .orbit-node:nth-child(4) { --orbit-delay: 340ms; }
   .js-reveal .learning-orbit .orbit-connections path {
-    stroke-dasharray: 1;
-    stroke-dashoffset: 0;
+    stroke-dasharray: 1; stroke-dashoffset: 0;
     transition: stroke-dashoffset 600ms var(--ease-out) 100ms;
   }
 }
-
-@keyframes alq-rise {
-  from { opacity: 0; transform: translateY(8px); }
-  to { opacity: 1; transform: none; }
-}
-
-/* Desktop hero copy is left-aligned, so its actions start on the same edge */
-@media (min-width: 1101px) {
-  body .hero .hero-actions { justify-content: flex-start; }
-}
+@keyframes alq-rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
